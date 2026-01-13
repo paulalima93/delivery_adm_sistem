@@ -1,0 +1,47 @@
+{
+  "exemplo": "Estrutura de um documento na coleção 'pedidos' do Firestore",
+  "pedido": {
+    "cliente": "João Silva",
+    "telefone": "(11) 99999-9999",
+    "endereco": "Rua das Flores, 123 - Apto 45, São Paulo - SP",
+    "data": "Timestamp do Firestore (use serverTimestamp() ao criar)",
+    "status": "pendente",
+    "itens": [
+      {
+        "nome": "Hambúrguer Artesanal",
+        "quantidade": 2,
+        "preco": 25.00,
+        "descricao": "Hambúrguer com queijo, alface e tomate"
+      },
+      {
+        "nome": "Batata Frita",
+        "quantidade": 1,
+        "preco": 12.00,
+        "descricao": "Porção média"
+      },
+      {
+        "nome": "Refrigerante",
+        "quantidade": 2,
+        "preco": 5.00,
+        "descricao": "Coca-Cola 350ml"
+      }
+    ],
+    "subtotal": 67.00,
+    "taxaEntrega": 5.00,
+    "desconto": 0.00,
+    "total": 72.00,
+    "observacoes": "Sem cebola no hambúrguer"
+  },
+  "status_possiveis": [
+    "pendente",
+    "em_preparo",
+    "pronto",
+    "entregue",
+    "cancelado"
+  ],
+  "notas": {
+    "data": "Use Timestamp do Firestore. Exemplo: FieldValue.serverTimestamp()",
+    "itens": "Array de objetos. Os campos 'nome', 'quantidade' e 'preco' são recomendados, mas outros campos podem ser adicionados",
+    "campos_opcionais": "telefone, endereco, observacoes, desconto são opcionais. O app funciona mesmo sem eles."
+  }
+}
